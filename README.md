@@ -1,18 +1,29 @@
-# Salesforce DX Project: Next Steps
+Recruitment Management System (Salesforce)
+📌 Overview
+The Recruitment Management System is built on Salesforce to manage the end-to-end hiring process. It enables recruiters to track candidates, manage job applications, automate status updates, and generate insights using reports and dashboards.
 
-Now that you’ve created a Salesforce DX project, what’s next? Here are some documentation resources to get you started.
+🚀 Features
+Candidate & Application Management
+Automated Hiring Workflow using Flows
+Interview Scheduling System
+Offer Management
+Email Notifications Automation
+HR Dashboard & Reports
 
-## How Do You Plan to Deploy Your Changes?
+🛠️ Tech Stack
+Salesforce Lightning
+Flow Builder
+Validation Rules
 
-Do you want to deploy a set of changes, or create a self-contained application? Choose a [development model](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models).
+📊 Key Highlights
+Built multiple Record-Triggered Flows
+Implemented automation for status updates
+Designed interactive dashboards for HR insights
 
-## Configure Your Salesforce DX Project
+🧠 Learnings
+Hands-on experience with Salesforce automation
+Data modeling and object relationships
+Real-world CRM use case implementation
 
-The `sfdx-project.json` file contains useful configuration information for your project. See [Salesforce DX Project Configuration](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_ws_config.htm) in the _Salesforce DX Developer Guide_ for details about this file.
-
-## Read All About It
-
-- [Salesforce Extensions Documentation](https://developer.salesforce.com/tools/vscode/)
-- [Salesforce CLI Setup Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_setup.meta/sfdx_setup/sfdx_setup_intro.htm)
-- [Salesforce DX Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_intro.htm)
-- [Salesforce CLI Command Reference](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference.htm)
+📎 Author
+Aditi Sao
